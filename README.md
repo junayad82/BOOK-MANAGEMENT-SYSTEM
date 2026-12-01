@@ -1,5 +1,5 @@
 
-# LIBRARY-MANAGEMENT-SYSTEM
+# BOOK MANAGEMENT SYSTEM
 A library management system built with python
 
 
