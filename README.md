@@ -1,6 +1,5 @@
-
 # BOOK MANAGEMENT SYSTEM
-A library management system built with python
+A book management system built with python
 
 
 ## Fetures
